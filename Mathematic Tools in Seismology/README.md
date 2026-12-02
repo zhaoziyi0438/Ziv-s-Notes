@@ -1,1 +1,8 @@
-
+-Calculus
+-Linear Algebra
+-Tensor Algebra
+-Tensor Calculus
+-Differential Equations (ODEs & PDEs)
+-Functional Analysis
+-Group Theory
+-Applications in Seismology
